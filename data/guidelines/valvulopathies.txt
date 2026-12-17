@@ -1,0 +1,7 @@
+Domaine : Valvulopathies (mitrale, aortique, tricuspide — incluant atteintes rhumatismales et dégénératives)
+Caractéristiques observées types : Épaississement, calcification, prolapsus ou restriction de mobilité des feuillets valvulaires ; ouverture limitée ou fusion commissurale (sténose) ; défaut de coaptation ou jet régurgitant au Doppler couleur (régurgitation) ; retentissement sur les cavités (dilatation oreillette/ventricule).
+Logique d'orientation (soumise à validation médicale) :
+- Normal : valves fines, mobilité libre, absence de sténose ou de régurgitation pathologique.
+- Suspecté : anomalie valvulaire discrète, jet régurgitant minime/isolé ou critères incomplets nécessitant confirmation.
+- Confirmé : faisceau concordant de signes morphologiques et/ou Doppler caractéristiques d'une atteinte valvulaire (à graduer et valider par le clinicien).
+Rappel : aide à l'annotation uniquement ; décision finale réservée au médecin.

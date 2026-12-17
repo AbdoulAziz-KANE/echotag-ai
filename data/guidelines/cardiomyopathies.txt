@@ -1,0 +1,7 @@
+Domaine : Cardiomyopathies (hypertrophique, dilatée, restrictive — repères ESC)
+Caractéristiques observées types : Épaississement pariétal ventriculaire gauche (symétrique ou asymétrique, septal) ou dilatation cavitaire avec altération de la contractilité ; dilatation bi-atriale à ventricules peu dilatés avec profil restrictif ; mouvement antérieur systolique de la valve mitrale (SAM) ou obstruction éventuelle.
+Logique d'orientation (soumise à validation médicale) :
+- Normal : épaisseurs pariétales, dimensions cavitaires et cinétique dans les normes sans phénotype cardiomyopathique.
+- Suspecté : épaississement pariétal modéré/équivoque, dilatation isolée ou aspect atypique nécessitant examens complémentaires ou relecture experte.
+- Confirmé : phénotype échocardiographique évocateur d'une cardiomyopathie (hypertrophique, dilatée ou restrictive) à interpréter avec le contexte clinique et génétique par le médecin.
+Rappel : aide à l'annotation uniquement ; décision finale réservée au médecin.

@@ -1,0 +1,7 @@
+Domaine : Fonction ventriculaire gauche et insuffisance cardiaque (référentiels ESC / ASE-EACVI)
+Caractéristiques observées types : Estimation de la fraction d'éjection du ventricule gauche (FEVG : préservée, modérément réduite ou altérée), volumes ventriculaires gauches, cinétique segmentaire ou globale (hypokinésie, akinésie, dyskinésie), aspect de l'oreillette gauche et indices de remplissage / pressions de remplissage.
+Logique d'orientation (soumise à validation médicale) :
+- Normal : fonction systolique VG normale et cinétique segmentaire homogène sans anomalie structurelle associée.
+- Suspecté : altération limite ou doute sur la cinétique segmentaire / qualité d'image limitant la mesure (ex. fenêtres acoustiques difficiles ou arythmie).
+- Confirmé : dysfonction systolique VG ou anomalies structurelles/fonctionnelles concordantes avec le cadre d'une insuffisance cardiaque (validation clinique indispensable).
+Rappel : aide à l'annotation uniquement ; décision finale réservée au médecin.

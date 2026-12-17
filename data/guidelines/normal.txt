@@ -1,0 +1,7 @@
+Domaine : Échocardiographie transthoracique normale (référence ASE/EACVI)
+Caractéristiques observées types : Cavités cardiaques de dimensions et volumes normaux, épaisseur pariétale normale, fonction systolique ventriculaire gauche préservée (FEVG normale), valves fines et souples sans sténose ni fuite pathologique significative, péricarde sec sans épanchement significatif, absence de masse ou végétation visible.
+Logique d'orientation (soumise à validation médicale) :
+- Normal : caractéristiques cohérentes avec une échocardiographie normale sans anomalie morphologique ou hémodynamique notable.
+- Suspecté : variante borderline ou mesure limite nécessitant vérification ou corrélation clinique.
+- Confirmé : non applicable pour un statut normal (si anomalie franche relevée, réorienter vers la fiche pathologique correspondante).
+Rappel : aide à l'annotation uniquement ; décision finale réservée au médecin.

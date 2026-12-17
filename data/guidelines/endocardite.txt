@@ -1,0 +1,7 @@
+Domaine : Suspicion d'endocardite infectieuse (repères ESC)
+Caractéristiques observées types : Masse mobile anormale (végétation) greffée sur une valve native, une prothèse ou du matériel intracardiaque, indépendante du mouvement normal des feuillets ; abcès ou pseudo-anévrisme péri-annulaire ; désinsertion prothétique ou apparition/aggravation d'une régurgitation valvulaire.
+Logique d'orientation (soumise à validation médicale) :
+- Normal : absence de végétation, lésion paravalvulaire ou fuite valvulaire nouvelle visible sur les plans explorés.
+- Suspecté : petit écho mobile douteux, artéfact ou régurgitation modérée sans lésion franche — nécessite relecture attentive, ETO ou contrôle selon la clinique.
+- Confirmé : lésion échocardiographique typique (végétation, abcès, déhiscence de prothèse) à intégrer aux critères cliniques et microbiologiques par l'équipe médicale.
+Rappel : aide à l'annotation uniquement ; décision finale réservée au médecin.

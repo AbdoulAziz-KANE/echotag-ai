@@ -1,0 +1,7 @@
+Domaine : Pathologies du péricarde (épanchement péricardique, tamponnade, constriction — repères ASE / ESC)
+Caractéristiques observées types : Espace clair liquidien péricardique (localisé ou circonférentiel, lame mesurée), épaississement ou hyperéchogénicité du péricarde ; signes hémodynamiques potentiels de tamponnade (collapsus diastolique des cavités droites, veine cave inférieure dilatée peu compliante) ; resserrement ou mouvement septal paradoxal / variations respiratoires.
+Logique d'orientation (soumise à validation médicale) :
+- Normal : péricarde fin sans épanchement ni signe de compression ou constriction.
+- Suspecté : lame liquidienne minime/équivoque ou signe Doppler/dynamique isolé à surveiller ou corréler à l'état hémodynamique.
+- Confirmé : épanchement significatif ou signes échocardiographiques concordants avec une atteinte péricardique / tamponnade / constriction (urgence potentielle : avis médical immédiat).
+Rappel : aide à l'annotation uniquement ; décision finale réservée au médecin.

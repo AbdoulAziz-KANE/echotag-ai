@@ -1,0 +1,7 @@
+Domaine : Cavités droites et hypertension pulmonaire (HTAP / retentissement pulmonaire)
+Caractéristiques observées types : Dimension et fonction systolique du ventricule droit (VD), dilatation de l'oreillette droite, aplatissement ou bombement du septum interventriculaire vers le VG, estimation des pressions pulmonaires (vélocité/gradient d'insuffisance tricuspide) et diamètre/collapsus de la veine cave inférieure.
+Logique d'orientation (soumise à validation médicale) :
+- Normal : cavités droites de taille et fonction normales, estimation des pressions pulmonaires normale.
+- Suspecté : dilatation légère, gradient tricuspidien limite ou signe indirect isolé justifiant une évaluation complète.
+- Confirmé : signes concordants de surcharge des cavités droites ou de probabilité élevée d'hypertension pulmonaire (validation et bilan étiologique par le médecin).
+Rappel : aide à l'annotation uniquement ; décision finale réservée au médecin.
