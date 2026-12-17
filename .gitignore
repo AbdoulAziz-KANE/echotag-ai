@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+checkpoints/
+data/clips/*.mp4
+*.pt
+*.pth
+.env

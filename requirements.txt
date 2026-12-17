@@ -1,0 +1,9 @@
+torch
+torchvision
+transformers
+accelerate
+faiss-cpu
+gradio
+opencv-python
+pillow
+numpy
